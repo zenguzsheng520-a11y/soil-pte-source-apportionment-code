@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the repository and the associated article."
+title: "Code for SOM, Huber-APCS–MLR and LightGBM–SHAP analysis of soil potentially toxic elements"
+type: software
+authors:
+  - family-names: "Zeng"
+    given-names: "Zusheng"
+  - family-names: "Liu"
+    given-names: "Guochen"
+  - family-names: "Liu"
+    given-names: "Xiaoyang"
+  - family-names: "Hu"
+    given-names: "Teng"
+version: 1.0.0
+date-released: 2026-08-12
+repository-code: "https://github.com/zenguzsheng520-a11y/soil-pte-source-apportionment-code"
+license: MIT
+keywords:
+  - potentially toxic elements
+  - self-organizing map
+  - Huber-APCS-MLR
+  - LightGBM
+  - SHAP
